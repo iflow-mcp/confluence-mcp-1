@@ -1,5 +1,5 @@
 {
-  "name": "@zereight/mcp-confluence",
+  "name": "@iflow-mcp/confluence-mcp",
   "version": "1.0.8",
   "description": "MCP server for using the Confluence API",
   "license": "MIT",
